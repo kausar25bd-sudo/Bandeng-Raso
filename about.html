@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us | Bandeng Raso</title>
+
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet">
 </head>
@@ -13,40 +14,37 @@
 <header class="header">
     <nav class="navbar container">
         <a href="index.html" class="logo">
-            <span>🐟</span>
-            <div>
-                <strong>Bandeng Raso</strong>
-                <small>Bandeng Presto Pilihan</small>
+            <img src="assets/logo-bandeng.png" alt="Logo Bandeng Raso">
+            <div class="logo-text">
+                <h2>Bandeng Raso</h2>
+                <p>Bandeng Presto Pilihan</p>
             </div>
         </a>
 
-        <button class="menu-toggle">☰</button>
+        <button class="menu-toggle" aria-label="Buka menu">☰</button>
 
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">about us</a></li>
+            <li><a href="about.html" class="active">About Us</a></li>
             <li><a href="produk.html">Produk</a></li>
             <li><a href="testimoni.html">Testimoni</a></li>
             <li><a href="kontak.html">Kontak</a></li>
         </ul>
 
         <div class="nav-icons">
-            <a href="produk.html">⌕</a>
-            <a href="produk.html">🛒</a>
+            <a href="produk.html" aria-label="Cari produk">⌕</a>
+            <a href="produk.html" aria-label="Lihat produk">🛒</a>
         </div>
     </nav>
 </header>
 
-<!-- BANNER -->
 <section class="page-banner">
     <h1>ABOUT US</h1>
 </section>
 
 <div class="gold-divider"></div>
 
-<!-- PENGENALAN -->
 <section class="about-page container">
-
     <h2>Mengenal Lebih Dekat Bandeng Raso</h2>
 
     <div class="about-images">
@@ -57,22 +55,16 @@
 
     <p class="about-description">
         Bandeng Raso merupakan produk olahan ikan bandeng presto
-        yang menghadirkan cita rasa khas dengan tekstur duri yang
-        lunak. Berlokasi di Pekanbaru, Riau, Bandeng Raso hadir
-        sebagai pilihan makanan praktis dan lezat untuk dinikmati
-        bersama keluarga. Dengan proses pengolahan yang
-        diperhatikan serta tambahan sambal khas sebagai
-        pelengkap, Bandeng Raso menawarkan pengalaman
-        menikmati ikan bandeng yang lebih mudah dan nikmat.
+        asal Pekanbaru, Riau, dengan tekstur duri lunak dan sambal
+        khas sebagai pelengkap. Menghadirkan makanan yang praktis
+        dan lezat, Bandeng Raso menjadi pilihan untuk dinikmati
+        bersama keluarga.
     </p>
-
 </section>
 
 <div class="gold-divider"></div>
 
-<!-- TUJUAN USAHA -->
 <section class="purpose container">
-
     <h2>TUJUAN USAHA</h2>
 
     <div class="purpose-images">
@@ -82,38 +74,48 @@
     </div>
 
     <p>
-        Bandeng Raso bertujuan untuk menghadirkan produk bandeng
-        presto berkualitas dengan cita rasa khas yang praktis dan
-        mudah dinikmati oleh berbagai kalangan masyarakat.
-        Selain menjaga kualitas produk dan kepuasan pelanggan,
-        Bandeng Raso juga berupaya memperluas jangkauan pemasaran
-        agar produknya semakin dikenal, tidak hanya di wilayah Riau,
-        tetapi juga ke berbagai daerah lainnya. Melalui
-        pengembangan pemasaran digital dan kerja sama dengan
-        reseller, Bandeng Raso berharap dapat terus berkembang
-        dan menjangkau lebih banyak pelanggan.
+        Bandeng Raso berupaya menjaga kualitas produk dan kepuasan
+        pelanggan sekaligus memperluas jangkauan pemasaran ke
+        berbagai daerah. Melalui pemasaran digital dan kerja sama
+        dengan reseller, Bandeng Raso berharap semakin dikenal
+        dan dapat menjangkau lebih banyak pelanggan.
     </p>
-
 </section>
 
-<!-- FOOTER -->
 <footer class="footer" id="kontak">
     <div class="container footer-grid">
 
-        <div>
-            <h3>🐟 Bandeng Raso</h3>
+        <div class="footer-about">
+            <h3>
+                <img src="assets/logo.png" alt="Logo Bandeng Raso">
+                Bandeng Raso
+            </h3>
+
             <p>Bandeng Raso, pilihan tepat untuk menikmati kelezatan Bandeng Presto yang gurih dan praktis.</p>
+
             <div class="socials">
-                <a href="#">◎</a>
-                <a href="#">♪</a>
-                <a href="#">f</a>
-                <a href="#">◉</a>
+                <a href="https://www.instagram.com/bandengraso?jplx=NnhzMmNoY2dobW00"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Instagram Bandeng Raso">◎</a>
+
+                <a href="https://www.tiktok.com/@bandeng.raso?_r=1&_t=ZS-9CAN7RBozfm"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="TikTok Bandeng Raso">♪</a>
+
+                <a href="https://www.facebook.com/people/Bandeng-Raso/pfbid02wPDgnK4aPhwThai6nn6ayQjwx15WK5iT5CHUi7WuRMVfNPmpANhgwCdWmBpsJSpfl/?rdid=7nGCfwzxRxLhxEKf&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1EdNuBjdf4%2F="
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Facebook Bandeng Raso">f</a>
+
+                <a href="https://wa.me/6281364402735"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="WhatsApp Bandeng Raso">◉</a>
             </div>
         </div>
 
         <div>
             <h4>Quick Link</h4>
             <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
             <a href="produk.html">Produk</a>
             <a href="testimoni.html">Testimoni</a>
             <a href="kontak.html">Kontak</a>
@@ -121,17 +123,18 @@
 
         <div>
             <h4>Hubungi Kami</h4>
-            <p>☏ +6281364402735</p>
+            <p>☏ +62 813-6440-2735</p>
             <p>✉ Hubungi melalui WhatsApp</p>
             <p>⌖ Jl. Bukit Barisan No.3</p>
         </div>
 
         <div>
             <h4>Dapatkan Info Terbaru!</h4>
-            <p>Ikuti kami untuk mendapatkan informasi promo dan produk terbaru dari Bandeng Raso.</p>
+            <p>Ikuti kami untuk mendapatkan informasi promo dan produk terbaru.</p>
+
             <form class="newsletter">
                 <input type="email" placeholder="Masukkan email Anda" required>
-                <button>Berlangganan</button>
+                <button type="submit">Berlangganan</button>
             </form>
         </div>
 

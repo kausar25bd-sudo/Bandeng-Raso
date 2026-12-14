@@ -4,46 +4,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product | Bandeng Raso</title>
+    <title>Produk | Bandeng Raso</title>
+
     <link rel="stylesheet" href="style.css">
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet">
 </head>
-<body>
 
+<body class="produk-page">
+
+<!-- NAVBAR -->
 <header class="header">
     <nav class="navbar container">
+
         <a href="index.html" class="logo">
-            <span>🐟</span>
-            <div><strong>Bandeng Raso</strong><small>Bandeng Presto Pilihan</small></div>
+            <img src="assets/logo-bandeng.png" alt="Logo Bandeng Raso">
+
+            <div class="logo-text">
+                <h2>Bandeng Raso</h2>
+                <p>Bandeng Presto Pilihan</p>
+            </div>
         </a>
-        <button class="menu-toggle">☰</button>
+
+        <button class="menu-toggle" aria-label="Buka menu">☰</button>
+
         <ul class="nav-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">about us</a></li>
-            <li><a href="produk.html">Produk</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="produk.html" class="active">Produk</a></li>
             <li><a href="testimoni.html">Testimoni</a></li>
             <li><a href="kontak.html">Kontak</a></li>
         </ul>
+
         <div class="nav-icons">
-            <a href="#daftar-produk">⌕</a>
-            <a href="#daftar-produk">🛒</a>
+            <button type="button" class="search-toggle" id="search-toggle" aria-label="Cari produk">⌕</button>
+
+            <input
+                type="text"
+                id="product-search"
+                class="product-search"
+                placeholder="Cari produk..."
+            >
+
+            <a href="#daftar-produk" aria-label="Keranjang">🛒</a>
         </div>
+
     </nav>
 </header>
 
+<!-- BANNER -->
 <section class="page-banner">
     <h1>PRODUCT</h1>
 </section>
 
 <div class="gold-divider"></div>
 
+
+<!-- DAFTAR PRODUK -->
 <section class="product-page container" id="daftar-produk">
 
-    <h2>PRODUCT BANDENG RASO</h2>
+    <div class="product-heading">
+        <h2>PRODUCT BANDENG RASO</h2>
+        <p>
+            Nikmati kelezatan Bandeng Presto dengan duri lunak,
+            daging lembut, dan sambal khas Bandeng Raso.
+        </p>
+    </div>
 
     <div class="catalog-grid">
 
-        <!-- PRODUK 1 -->
+        <!-- PRODUK 120-140 GR -->
         <article class="catalog-card">
 
             <div class="product-label">
@@ -51,9 +81,9 @@
                 <small>Porsi Praktis</small>
             </div>
 
-            <img src="assets/produk-bandeng-120.jpg" alt="Bandeng Presto 120 gram">
+            <img src="assets/produk-bandeng-120.jpg" alt="Bandeng Presto 120–140 gram">
 
-            <h3>Bandeng raso</h3>
+            <h3>Bandeng Raso Small</h3>
 
             <p>
                 Ukuran personal yang pas untuk bekal harian
@@ -63,18 +93,23 @@
             <strong>Rp25.000</strong>
 
             <ul class="product-benefits">
-                <li>♧ Duri lunak menyeluruh dan aman</li>
-                <li>♜ Bumbu rempah tradisional meresap</li>
-                <li>▣ Kemasan vakum higienis dan praktis</li>
+                <li>✓ Duri lunak dan mudah dinikmati</li>
+                <li>✓ Bumbu rempah meresap</li>
+                <li>✓ Kemasan vakum praktis</li>
             </ul>
 
-            <a class="order-button" href="https://wa.me/6281364402735?text=Halo%20Bandeng%20Raso%2C%20saya%20ingin%20memesan%20ukuran%20120-140%20gram">
+            <a class="order-button"
+               href="https://wa.me/6281364402735?text=Halo%20Bandeng%20Raso%2C%20saya%20ingin%20memesan%20ukuran%20120-140%20gram">
                 🛒 Pesan Sekarang
             </a>
 
+            <button class="detail-button" onclick="openProductModal('modal-120')">
+                Lihat Detail Produk
+            </button>
+
         </article>
 
-        <!-- PRODUK 2 -->
+        <!-- PRODUK 170-190 GR -->
         <article class="catalog-card">
 
             <div class="product-label">
@@ -82,99 +117,394 @@
                 <small>Favorit Keluarga</small>
             </div>
 
-            <img src="assets/produk-bandeng-170.jpg" alt="Bandeng Presto 170 gram">
+            <img src="assets/produk-bandeng-170.jpg" alt="Bandeng Presto 170–190 gram">
 
-            <h3>Bandeng raso</h3>
+            <h3>Bandeng Raso Medium</h3>
 
             <p>
-                Porsi paling diminati keluarga dengan daging
-                tebal, gurih alami, dan siap digoreng atau dikukus.
+                Porsi lebih besar dengan daging yang lembut,
+                gurih alami, dan praktis untuk hidangan keluarga.
             </p>
 
             <strong>Rp35.000</strong>
 
             <ul class="product-benefits">
-                <li>♧ Ikan bandeng segar pilihan terbaik</li>
-                <li>♜ Daging tebal, gurih, tidak bau tanah</li>
-                <li>◷ Siap saji dalam beberapa menit</li>
+                <li>✓ Ikan bandeng pilihan</li>
+                <li>✓ Daging lembut dan duri lunak</li>
+                <li>✓ Praktis untuk hidangan keluarga</li>
             </ul>
 
-            <a class="order-button" href="https://wa.me/6281364402735?text=Halo%20Bandeng%20Raso%2C%20saya%20ingin%20memesan%20ukuran%20170-190%20gram">
+            <a class="order-button"
+               href="https://wa.me/6281364402735?text=Halo%20Bandeng%20Raso%2C%20saya%20ingin%20memesan%20ukuran%20170-190%20gram">
                 🛒 Pesan Sekarang
             </a>
 
+            <button class="detail-button" onclick="openProductModal('modal-170')">
+                Lihat Detail Produk
+            </button>
+
         </article>
 
-        <!-- PRODUK 3 -->
+        <!-- PRODUK JUMBO -->
         <article class="catalog-card">
 
             <div class="product-label">
-                <span>Bandeng Presto Jumbo</span>
+                <span>220 gr</span>
                 <small>Sajian Spesial</small>
             </div>
 
-            <img src="assets/produk-bandeng-220.jpg" alt="Bandeng Presto 220 gram">
+            <img src="assets/produk-bandeng-220.jpg" alt="Bandeng Presto Jumbo 220 gram">
 
-            <h3>Bandeng raso</h3>
+            <h3>Bandeng Raso Jumbo</h3>
 
             <p>
-                Ukuran besar istimewa dengan potongan daging
-                lebih mantap untuk acara keluarga maupun oleh-oleh.
+                Ukuran besar dengan potongan daging lebih mantap,
+                cocok untuk sajian keluarga maupun oleh-oleh.
             </p>
 
             <strong>Rp45.000</strong>
 
             <ul class="product-benefits">
-                <li>♧ Ukuran ekstra besar dan berdaging padat</li>
-                <li>♜ Cocok untuk hantaran dan oleh-oleh</li>
-                <li>▣ Tahan lama dalam kemasan tersegel</li>
+                <li>✓ Ukuran lebih besar</li>
+                <li>✓ Daging lembut dan duri lunak</li>
+                <li>✓ Nikmat bersama sambal khas</li>
             </ul>
 
-            <a class="order-button" href="https://wa.me/6281364402735?text=Halo%20Bandeng%20Raso%2C%20saya%20ingin%20memesan%20ukuran%20220%20gram">
+            <a class="order-button"
+               href="https://wa.me/6281364402735?text=Halo%20Bandeng%20Raso%2C%20saya%20ingin%20memesan%20ukuran%20220%20gram">
                 🛒 Pesan Sekarang
             </a>
+
+            <button class="detail-button" onclick="openProductModal('modal-220')">
+                Lihat Detail Produk
+            </button>
 
         </article>
 
     </div>
 </section>
 
-<footer class="footer">
-    <div class="container footer-grid">
-        <div>
-            <h3>🐟 Bandeng Raso</h3>
-            <p>Bandeng Raso, pilihan tepat untuk menikmati kelezatan Bandeng Presto yang gurih dan praktis.</p>
-            <div class="socials"><a href="#">◎</a><a href="#">♪</a><a href="#">f</a><a href="#">◉</a></div>
+<!-- POP-UP PRODUK 120-140 GR -->
+<div class="product-modal" id="modal-120">
+
+    <div class="modal-content">
+
+        <button class="modal-close" onclick="closeProductModal('modal-120')">&times;</button>
+
+        <div class="modal-gallery">
+            <img src="assets/produk-bandeng-120.jpg" alt="Bandeng Raso 120 gram">
+            <img src="assets/produk-bandeng-120-2.jpg" alt="Bandeng Raso tampak dekat">
+            <img src="assets/produk-bandeng-120-3.jpg" alt="Bandeng Raso dengan sambal">
+
+            <button class="gallery-prev" onclick="changePhoto(this, -1)">&#10094;</button>
+            <button class="gallery-next" onclick="changePhoto(this, 1)">&#10095;</button>
         </div>
+
+        <div class="modal-info">
+
+            <span class="modal-category">PORSI PRAKTIS</span>
+            <h2>Bandeng Raso 120–140 gr</h2>
+            <h3>Rp25.000</h3>
+
+            <p>
+                Ukuran praktis yang cocok untuk menemani hidangan sehari-hari.
+                Diolah dengan teknik presto sehingga durinya menjadi lunak,
+                serta dilengkapi sambal khas Bandeng Raso.
+            </p>
+
+            <h4>Informasi Produk</h4>
+            <ul>
+                <li>Berat: 120–140 gram</li>
+                <li>Kemasan: Vakum</li>
+                <li>Keunggulan: Praktis, daging lembut, dan duri lunak.</li>
+            </ul>
+
+            <h4>Cara Penyimpanan</h4>
+            <p>
+                Simpan produk di dalam freezer dengan kemasan tetap tertutup
+                rapat. Ikuti petunjuk penyimpanan pada kemasan produk.
+            </p>
+
+            <a class="order-button"
+               href="https://wa.me/6281364402735?text=Halo%20Bandeng%20Raso%2C%20saya%20ingin%20memesan%20ukuran%20120-140%20gram">
+                🛒 Pesan Sekarang
+            </a>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- POP-UP PRODUK 170-190 GR -->
+<div class="product-modal" id="modal-170">
+
+    <div class="modal-content">
+
+        <button class="modal-close" onclick="closeProductModal('modal-170')">&times;</button>
+
+        <div class="modal-gallery">
+            <img src="assets/produk-bandeng-170.jpg" alt="Bandeng Raso 170 gram">
+            <img src="assets/produk-bandeng-170-2.jpg" alt="Bandeng Raso tampak dekat">
+            <img src="assets/produk-bandeng-170-3.jpg" alt="Bandeng Raso dengan sambal">
+
+            <button class="gallery-prev" onclick="changePhoto(this, -1)">&#10094;</button>
+            <button class="gallery-next" onclick="changePhoto(this, 1)">&#10095;</button>
+        </div>
+
+        <div class="modal-info">
+
+            <span class="modal-category">FAVORIT KELUARGA</span>
+            <h2>Bandeng Raso 170–190 gr</h2>
+            <h3>Rp35.000</h3>
+
+            <p>
+                Hadir dengan ukuran lebih besar untuk memberikan pengalaman
+                menikmati bandeng presto yang lebih puas. Memiliki tekstur
+                daging lembut, duri lunak, serta dilengkapi sambal khas
+                Bandeng Raso.
+            </p>
+
+            <h4>Informasi Produk</h4>
+            <ul>
+                <li>Berat: 170–190 gram</li>
+                <li>Kemasan: Vakum</li>
+                <li>Keunggulan: Porsi lebih besar, gurih, dan praktis dinikmati.</li>
+            </ul>
+
+            <h4>Cara Penyimpanan</h4>
+            <p>
+                Simpan produk di dalam freezer dengan kemasan tetap tertutup
+                rapat. Ikuti petunjuk penyimpanan pada kemasan produk.
+            </p>
+
+            <a class="order-button"
+               href="https://wa.me/6281364402735?text=Halo%20Bandeng%20Raso%2C%20saya%20ingin%20memesan%20ukuran%20170-190%20gram">
+                🛒 Pesan Sekarang
+            </a>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- POP-UP PRODUK JUMBO -->
+<div class="product-modal" id="modal-220">
+
+    <div class="modal-content">
+
+        <button class="modal-close" onclick="closeProductModal('modal-220')">&times;</button>
+
+        <div class="modal-gallery">
+            <img src="assets/produk-bandeng-220.jpg" alt="Bandeng Raso Jumbo">
+            <img src="assets/produk-bandeng-220-2.jpg" alt="Bandeng Raso Jumbo tampak dekat">
+            <img src="assets/produk-bandeng-220-3.jpg" alt="Bandeng Raso Jumbo dengan sambal">
+
+            <button class="gallery-prev" onclick="changePhoto(this, -1)">&#10094;</button>
+            <button class="gallery-next" onclick="changePhoto(this, 1)">&#10095;</button>
+        </div>
+
+        <div class="modal-info">
+
+            <span class="modal-category">SAJIAN SPESIAL</span>
+            <h2>Bandeng Raso Jumbo</h2>
+            <h3>Rp45.000</h3>
+
+            <p>
+                Pilihan tepat bagi kamu yang menginginkan sajian bandeng
+                presto dengan ukuran lebih besar. Dagingnya lembut,
+                durinya lunak, dan semakin nikmat disantap bersama
+                sambal khas Bandeng Raso.
+            </p>
+
+            <h4>Informasi Produk</h4>
+            <ul>
+                <li>Berat: Sekitar 220 gram</li>
+                <li>Kemasan: Vakum</li>
+                <li>Keunggulan: Ukuran besar dan cocok untuk sajian keluarga.</li>
+            </ul>
+
+            <h4>Cara Penyimpanan</h4>
+            <p>
+                Simpan produk di dalam freezer dengan kemasan tetap tertutup
+                rapat. Ikuti petunjuk penyimpanan pada kemasan produk.
+            </p>
+
+            <a class="order-button"
+               href="https://wa.me/6281364402735?text=Halo%20Bandeng%20Raso%2C%20saya%20ingin%20memesan%20ukuran%20220%20gram">
+                🛒 Pesan Sekarang
+            </a>
+
+        </div>
+    </div>
+</div>
+
+<!-- CARA PENYAJIAN -->
+<section class="serving-section container">
+
+    <div class="serving-heading">
+        <span>PANDUAN PENYAJIAN</span>
+
+        <h2>Cara Menyajikan Bandeng Raso</h2>
+
+        <p>
+            Ikuti langkah sederhana berikut untuk menikmati
+            kelezatan Bandeng Raso bersama sambal khasnya.
+        </p>
+    </div>
+
+    <div class="serving-steps">
+
+        <div class="serving-step">
+            <span class="step-number">01</span>
+            <h3>Keluarkan dari Freezer</h3>
+            <p>
+                Keluarkan ikan dari freezer dan cairkan
+                dengan cara yang aman sebelum diolah.
+            </p>
+        </div>
+
+        <div class="serving-step">
+            <span class="step-number">02</span>
+            <h3>Potong Sesuai Selera</h3>
+            <p>
+                Potong ikan sesuai dengan ukuran
+                dan selera yang diinginkan.
+            </p>
+        </div>
+
+        <div class="serving-step">
+            <span class="step-number">03</span>
+            <h3>Celupkan dan Goreng</h3>
+            <p>
+                Celupkan potongan ikan ke dalam kocokan
+                telur, kemudian goreng hingga matang.
+            </p>
+        </div>
+
+        <div class="serving-step">
+            <span class="step-number">04</span>
+            <h3>Sajikan dengan Sambal</h3>
+            <p>
+                Sajikan Bandeng Raso bersama sambal khas
+                untuk melengkapi hidangan.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="serving-storage">
+        <span>❄</span>
+
+        <div>
+            <h3>Petunjuk Penyimpanan</h3>
+            <p>
+                Simpan Bandeng Raso di dalam freezer
+                pada suhu -18°C sesuai petunjuk pada kemasan
+                untuk membantu menjaga kualitas produk.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div>
+            <h3>
+                <img src="assets/logo-bandeng.png" alt="Logo Bandeng Raso">
+                Bandeng Raso
+            </h3>
+
+            <p>
+                Bandeng Raso, pilihan tepat untuk menikmati kelezatan
+                Bandeng Presto yang gurih dan praktis.
+            </p>
+
+            <div class="socials">
+                <a href="https://www.instagram.com/bandengraso?jplx=NnhzMmNoY2dobW00"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Instagram Bandeng Raso">◎</a>
+
+                <a href="https://www.tiktok.com/@bandeng.raso?_r=1&_t=ZS-9CAN7RBozfm"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="TikTok Bandeng Raso">♪</a>
+
+                <a href="https://www.facebook.com/people/Bandeng-Raso/pfbid02wPDgnK4aPhwThai6nn6ayQjwx15WK5iT5CHUi7WuRMVfNPmpANhgwCdWmBpsJSpfl/?rdid=7nGCfwzxRxLhxEKf&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1EdNuBjdf4%2F="
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Facebook Bandeng Raso">f</a>
+
+                <a href="https://wa.me/6281364402735"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="WhatsApp Bandeng Raso">◉</a>
+            </div>
+        </div>
+
         <div>
             <h4>Quick Link</h4>
             <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
             <a href="produk.html">Produk</a>
             <a href="testimoni.html">Testimoni</a>
             <a href="kontak.html">Kontak</a>
         </div>
+
         <div>
             <h4>Hubungi Kami</h4>
-            <p>☏ +6281364402735</p>
+            <p>☏ +62 813-6440-2735</p>
             <p>✉ Hubungi melalui WhatsApp</p>
             <p>⌖ Jl. Bukit Barisan No.3</p>
         </div>
+
         <div>
             <h4>Dapatkan Info Terbaru!</h4>
-            <p>Ikuti kami untuk mendapatkan informasi promo dan produk terbaru dari Bandeng Raso.</p>
+
+            <p>
+                Ikuti kami untuk mendapatkan informasi promo
+                dan produk terbaru dari Bandeng Raso.
+            </p>
+
             <form class="newsletter">
                 <input type="email" placeholder="Masukkan email Anda" required>
-                <button>Berlangganan</button>
+                <button type="submit">Berlangganan</button>
             </form>
         </div>
+
     </div>
+
     <div class="footer-bottom container">
         <p>© 2026 Bandeng Raso. Seluruh hak cipta dilindungi.</p>
         <p>Bandeng Presto Berkualitas & Higienis</p>
     </div>
+
 </footer>
 
 <script src="script.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const searchInput = document.querySelector(".product-search");
+    const productCards = document.querySelectorAll(".catalog-card");
+
+    if (!searchInput) return;
+
+    searchInput.addEventListener("input", function () {
+        const keyword = this.value.toLowerCase().trim();
+        let found = 0;
+
+        productCards.forEach(function (card) {
+            const productName = card.querySelector("h3")?.textContent.toLowerCase() || "";
+
+            if (productName.includes(keyword)) {
+                card.classList.remove("hidden");
+                found++;
+            } else {
+                card.classList.add("hidden");
+            }
+        });
+    });
+});
+</script>
 </body>
 </html>
-

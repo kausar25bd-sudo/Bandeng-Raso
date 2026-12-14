@@ -13,8 +13,12 @@
 <header class="header">
     <nav class="navbar container">
         <a href="index.html" class="logo">
-            <span>🐟</span>
-            <div><strong>Bandeng Raso</strong><small>Bandeng Presto Pilihan</small></div>
+            <img src="assets/logo-bandeng.png" alt="Logo Bandeng Raso">
+
+            <div class="logo-text">
+                <h2>Bandeng Raso</h2>
+                <p>Bandeng Presto Pilihan</p>
+            </div>
         </a>
         <button class="menu-toggle">☰</button>
         <ul class="nav-links">
@@ -92,27 +96,111 @@
         </article>
 
     </div>
+
+    <!-- FORM KIRIM TESTIMONI -->
+    <div class="review-form-section">
+        <h2>Bagikan Pengalaman Anda</h2>
+        <p>Ceritakan pengalaman Anda setelah menikmati Bandeng Raso.</p>
+
+        <form id="review-form">
+            <div class="form-group">
+                <label for="nama">Nama Anda</label>
+                <input
+                    type="text"
+                    id="nama"
+                    name="nama"
+                    placeholder="Masukkan nama Anda"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label>Berikan Rating</label>
+
+                <div class="rating-input">
+                    <input type="radio" id="star5" name="rating" value="5" required>
+                    <label for="star5">★</label>
+
+                    <input type="radio" id="star4" name="rating" value="4">
+                    <label for="star4">★</label>
+
+                    <input type="radio" id="star3" name="rating" value="3">
+                    <label for="star3">★</label>
+
+                    <input type="radio" id="star2" name="rating" value="2">
+                    <label for="star2">★</label>
+
+                    <input type="radio" id="star1" name="rating" value="1">
+                    <label for="star1">★</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="pesan">Pesan atau Ulasan</label>
+                <textarea
+                    id="pesan"
+                    name="pesan"
+                    rows="5"
+                    placeholder="Tuliskan pengalaman Anda..."
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="review-submit">
+                Kirim Testimoni
+            </button>
+
+            <p id="review-message"></p>
+        </form>
+    </div>
 </section>
 
 <footer class="footer">
+
     <div class="container footer-grid">
+
         <div>
-            <h3>🐟 Bandeng Raso</h3>
-            <p>Bandeng Raso, pilihan tepat untuk menikmati kelezatan Bandeng Presto yang gurih dan praktis.</p>
-            <div class="socials"><a href="#">◎</a><a href="#">♪</a><a href="#">f</a><a href="#">◉</a></div>
+            <h3>
+                <img src="assets/logo-bandeng.png" alt="Logo Bandeng Raso">
+                Bandeng Raso
+            </h3>
+
+            <p>
+                Bandeng Raso, pilihan tepat untuk menikmati kelezatan
+                Bandeng Presto yang gurih dan praktis.
+            </p>
+
+            <div class="socials">
+                <a href="https://www.instagram.com/bandengraso?jplx=NnhzMmNoY2dobW00"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Instagram Bandeng Raso">◎</a>
+
+                <a href="https://www.tiktok.com/@bandeng.raso?_r=1&_t=ZS-9CAN7RBozfm"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="TikTok Bandeng Raso">♪</a>
+
+                <a href="https://www.facebook.com/people/Bandeng-Raso/pfbid02wPDgnK4aPhwThai6nn6ayQjwx15WK5iT5CHUi7WuRMVfNPmpANhgwCdWmBpsJSpfl/?rdid=7nGCfwzxRxLhxEKf&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1EdNuBjdf4%2F="
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Facebook Bandeng Raso">f</a>
+
+                <a href="https://wa.me/6281364402735"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="WhatsApp Bandeng Raso">◉</a>
+            </div>
         </div>
         <div>
             <h4>Quick Link</h4>
             <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
             <a href="produk.html">Produk</a>
             <a href="testimoni.html">Testimoni</a>
             <a href="kontak.html">Kontak</a>
         </div>
         <div>
             <h4>Hubungi Kami</h4>
-            <p>☏ +6281364402735</p>
+            <p>☏ +62 813-6440-2735</p>
             <p>✉ Hubungi melalui WhatsApp</p>
-            <p>⌖ Jl. Bukit Barisan No.3</p>
+            <p>⌖ Jl. Sapta Taruna B3, Jl. Bukit Barisan </p>
         </div>
         <div>
             <h4>Dapatkan Info Terbaru!</h4>
