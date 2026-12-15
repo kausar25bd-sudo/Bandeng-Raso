@@ -132,7 +132,7 @@ header {
 }
 
 .nav-links a {
-    color: var(--brown);
+    color: #f7f0e4;
     font-size: 13px;
     font-weight: 600;
     transition: 0.3s;
